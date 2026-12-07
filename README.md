@@ -3,7 +3,7 @@
 <p align="center">Bank assistant powered by AI for card support. Customers check their cards, block them and report unknown charges from a chat, while every action stays under the bank's control.</p>
 
 <p align="center">
-  <img src="chat.png" alt="Bankai chat" width="100%">
+  <img src="demo.gif" alt="Bankai demo" width="100%">
 </p>
 
 ## Features
