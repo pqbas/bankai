@@ -1,0 +1,13 @@
+[project]
+name = "bankai"
+version = "0.1.0"
+description = "Bank assistant powered by AI for card support"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.165.2",
+  "langchain>=1.5.2",
+  "langchain-anthropic>=1.9.0",
+  "langgraph>=1.0",
+  "python-dotenv>=1.2.4",
+  "uvicorn>=0.56.0",
+]

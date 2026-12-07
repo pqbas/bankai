@@ -1,0 +1,15 @@
+{
+  "cards": {
+    "4821": {"customer_id": "c-001", "type": "crédito", "status": "active"},
+    "7730": {"customer_id": "c-001", "type": "débito", "status": "active"},
+    "1199": {"customer_id": "c-002", "type": "crédito", "status": "active"}
+  },
+  "transactions": {
+    "4821": [
+      {"date": "2026-12-05", "merchant": "Supermercado La Torre", "amount": 312.40},
+      {"date": "2026-12-06", "merchant": "STEAMGAMES.COM", "amount": 899.00}
+    ],
+    "7730": [{"date": "2026-12-04", "merchant": "Cajero zona 10", "amount": 500.00}],
+    "1199": [{"date": "2026-12-03", "merchant": "Gasolinera Puma", "amount": 250.00}]
+  }
+}
